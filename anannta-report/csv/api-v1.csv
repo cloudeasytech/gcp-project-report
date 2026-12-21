@@ -1,0 +1,54 @@
+version,service,resource_type,resource_name,resource_id,region,resource_status,public_access,principal,assigned_role,risk_level,finding,evidence,recommendation,audit_status
+v1,api,cloud_functions,cloud-functions,projects/theta-webbing-484912-u9,global,NOT_CHECKED,n/a,,,INFO,cloud-functions was not checked,"API [cloudfunctions.googleapis.com] not enabled on project 
+[theta-webbing-484912-u9]. Would you like to enable and retry (this will take a 
+few minutes)? (y/N)?  
+ERROR: (gcloud.functions.list) [divy; API was not enabled",Do not enable APIs during this read-only review. Check later with an authorized admin.,NOT_CHECKED
+v1,api,enabled_api,alloydb.googleapis.com,alloydb.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=AlloyDB API,Disable unused APIs.,PASS
+v1,api,enabled_api,analyticshub.googleapis.com,analyticshub.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Analytics Hub API,Disable unused APIs.,PASS
+v1,api,enabled_api,artifactregistry.googleapis.com,artifactregistry.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Artifact Registry API,Disable unused APIs.,PASS
+v1,api,enabled_api,bigquery.googleapis.com,bigquery.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=BigQuery API,Disable unused APIs.,PASS
+v1,api,enabled_api,bigqueryconnection.googleapis.com,bigqueryconnection.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=BigQuery Connection API,Disable unused APIs.,PASS
+v1,api,enabled_api,bigquerydatapolicy.googleapis.com,bigquerydatapolicy.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=BigQuery Data Policy API,Disable unused APIs.,PASS
+v1,api,enabled_api,bigquerydatatransfer.googleapis.com,bigquerydatatransfer.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=BigQuery Data Transfer API,Disable unused APIs.,PASS
+v1,api,enabled_api,bigquerymigration.googleapis.com,bigquerymigration.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=BigQuery Migration API,Disable unused APIs.,PASS
+v1,api,enabled_api,bigqueryreservation.googleapis.com,bigqueryreservation.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=BigQuery Reservation API,Disable unused APIs.,PASS
+v1,api,enabled_api,bigquerystorage.googleapis.com,bigquerystorage.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=BigQuery Storage API,Disable unused APIs.,PASS
+v1,api,enabled_api,cloudapis.googleapis.com,cloudapis.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Google Cloud APIs,Disable unused APIs.,PASS
+v1,api,enabled_api,cloudbuild.googleapis.com,cloudbuild.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud Build API,Disable unused APIs.,PASS
+v1,api,enabled_api,cloudkms.googleapis.com,cloudkms.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud Key Management Service (KMS) API,Disable unused APIs.,PASS
+v1,api,enabled_api,cloudresourcemanager.googleapis.com,cloudresourcemanager.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud Resource Manager API,Disable unused APIs.,PASS
+v1,api,enabled_api,cloudtrace.googleapis.com,cloudtrace.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud Trace API,Disable unused APIs.,PASS
+v1,api,enabled_api,compute.googleapis.com,compute.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Compute Engine API,Disable unused APIs.,PASS
+v1,api,enabled_api,containeranalysis.googleapis.com,containeranalysis.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Container Analysis API,Disable unused APIs.,PASS
+v1,api,enabled_api,containerregistry.googleapis.com,containerregistry.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Container Registry API,Disable unused APIs.,PASS
+v1,api,enabled_api,containerscanning.googleapis.com,containerscanning.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Container Scanning API,Disable unused APIs.,PASS
+v1,api,enabled_api,dataform.googleapis.com,dataform.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Dataform API,Disable unused APIs.,PASS
+v1,api,enabled_api,dataplex.googleapis.com,dataplex.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud Dataplex API,Disable unused APIs.,PASS
+v1,api,enabled_api,datastore.googleapis.com,datastore.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud Datastore API,Disable unused APIs.,PASS
+v1,api,enabled_api,firebaserules.googleapis.com,firebaserules.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Firebase Rules API,Disable unused APIs.,PASS
+v1,api,enabled_api,firestore.googleapis.com,firestore.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud Firestore API,Disable unused APIs.,PASS
+v1,api,enabled_api,iam.googleapis.com,iam.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Identity and Access Management (IAM) API,Disable unused APIs.,PASS
+v1,api,enabled_api,iamcredentials.googleapis.com,iamcredentials.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=IAM Service Account Credentials API,Disable unused APIs.,PASS
+v1,api,enabled_api,iap.googleapis.com,iap.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud Identity-Aware Proxy API,Disable unused APIs.,PASS
+v1,api,enabled_api,logging.googleapis.com,logging.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud Logging API,Disable unused APIs.,PASS
+v1,api,enabled_api,monitoring.googleapis.com,monitoring.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud Monitoring API,Disable unused APIs.,PASS
+v1,api,enabled_api,networkmanagement.googleapis.com,networkmanagement.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Network Management API,Disable unused APIs.,PASS
+v1,api,enabled_api,networksecurity.googleapis.com,networksecurity.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Network Security API,Disable unused APIs.,PASS
+v1,api,enabled_api,osconfig.googleapis.com,osconfig.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=OS Config API,Disable unused APIs.,PASS
+v1,api,enabled_api,oslogin.googleapis.com,oslogin.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud OS Login API,Disable unused APIs.,PASS
+v1,api,enabled_api,privilegedaccessmanager.googleapis.com,privilegedaccessmanager.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Privileged Access Manager API,Disable unused APIs.,PASS
+v1,api,enabled_api,pubsub.googleapis.com,pubsub.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud Pub/Sub API,Disable unused APIs.,PASS
+v1,api,enabled_api,run.googleapis.com,run.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud Run Admin API,Disable unused APIs.,PASS
+v1,api,enabled_api,servicemanagement.googleapis.com,servicemanagement.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Service Management API,Disable unused APIs.,PASS
+v1,api,enabled_api,serviceusage.googleapis.com,serviceusage.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Service Usage API,Disable unused APIs.,PASS
+v1,api,enabled_api,sql-component.googleapis.com,sql-component.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud SQL,Disable unused APIs.,PASS
+v1,api,enabled_api,storage-api.googleapis.com,storage-api.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Google Cloud Storage JSON API,Disable unused APIs.,PASS
+v1,api,enabled_api,storage-component.googleapis.com,storage-component.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud Storage,Disable unused APIs.,PASS
+v1,api,enabled_api,storage.googleapis.com,storage.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud Storage API,Disable unused APIs.,PASS
+v1,api,enabled_api,sts.googleapis.com,sts.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Security Token Service API,Disable unused APIs.,PASS
+v1,api,enabled_api,telemetry.googleapis.com,telemetry.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Telemetry API,Disable unused APIs.,PASS
+v1,api,artifact_repository,stepmint-backend,projects/theta-webbing-484912-u9/locations/asia-south1/repositories/stepmint-backend,asia-south1,ACTIVE,no,,,INFO,Artifact repository inventoried,format=DOCKER mode=STANDARD_REPOSITORY,Keep repositories private.,PASS
+v1,api,pubsub_topic,container-analysis-occurrences-v1,projects/theta-webbing-484912-u9/topics/container-analysis-occurrences-v1,global,ACTIVE,no,,,INFO,Pub/Sub topic inventoried,message contents not read,Keep topic IAM least privilege.,PASS
+v1,api,pubsub_topic,container-analysis-notes-v1,projects/theta-webbing-484912-u9/topics/container-analysis-notes-v1,global,ACTIVE,no,,,INFO,Pub/Sub topic inventoried,message contents not read,Keep topic IAM least privilege.,PASS
+v1,api,pubsub_topic,container-analysis-notes-v1beta1,projects/theta-webbing-484912-u9/topics/container-analysis-notes-v1beta1,global,ACTIVE,no,,,INFO,Pub/Sub topic inventoried,message contents not read,Keep topic IAM least privilege.,PASS
+v1,api,pubsub_topic,container-analysis-occurrences-v1beta1,projects/theta-webbing-484912-u9/topics/container-analysis-occurrences-v1beta1,global,ACTIVE,no,,,INFO,Pub/Sub topic inventoried,message contents not read,Keep topic IAM least privilege.,PASS

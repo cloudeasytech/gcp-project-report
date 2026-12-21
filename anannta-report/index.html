@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Anannta GCP security dashboard</title>
+  <style>
+    :root {
+      --text: #111827;
+      --muted: #374151;
+      --line: #d1d5db;
+      --red: #991b1b;
+      --red-bg: #fef2f2;
+      --red-line: #dc2626;
+      --exposure: #9f1239;
+      --exposure-bg: #fff1f2;
+      --amber: #92400e;
+      --amber-bg: #fffbeb;
+      --green: #166534;
+      --green-bg: #f0fdf4;
+      --green-line: #16a34a;
+      --blue: #1d4ed8;
+      --side: #111827;
+      --side-text: #f9fafb;
+    }
+    * { box-sizing: border-box; }
+    html { font-size: 16px; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f8fafc;
+      color: var(--text);
+      line-height: 1.45;
+    }
+    .layout { display: flex; min-height: 100vh; }
+    .sidebar {
+      width: 260px;
+      flex: 0 0 260px;
+      background: var(--side);
+      color: var(--side-text);
+      padding: 16px 12px 24px;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow: auto;
+    }
+    body.sidebar-hidden .sidebar { display: none; }
+    .brand { padding: 4px 8px 12px; }
+    .brand h1 { margin: 0 0 6px; font-size: 22px; color: #fff; }
+    .brand p { margin: 0; color: #d1d5db; font-size: 14px; }
+    .versions, .nav { display: flex; flex-direction: column; gap: 6px; }
+    .versions { margin: 12px 0; }
+    .versions label {
+      color: #d1d5db;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 0 2px;
+    }
+    .versions select {
+      width: 100%;
+      font: inherit;
+      font-weight: 700;
+      border: 2px solid #9ca3af;
+      border-radius: 8px;
+      padding: 8px 10px;
+      background: #fff;
+      color: #111827;
+      cursor: pointer;
+    }
+    button, .download, input {
+      font: inherit;
+      border: 2px solid #9ca3af;
+      border-radius: 8px;
+      padding: 8px 10px;
+      background: #fff;
+      color: var(--text);
+      cursor: pointer;
+    }
+    .sidebar button {
+      width: 100%;
+      text-align: left;
+      background: #1f2937;
+      color: #f9fafb;
+      border-color: #374151;
+      font-weight: 700;
+    }
+    .sidebar button.active {
+      background: #fff;
+      color: #111827;
+      border-color: #fff;
+    }
+    .sidebar button.critical-nav { border-color: #fca5a5; color: #fecaca; }
+    .sidebar button.critical-nav.active { background: #fecaca; color: #7f1d1d; border-color: #fecaca; }
+    .sidebar button.exposure-nav { border-color: #fda4af; color: #fecdd3; }
+    .sidebar button.exposure-nav.active { background: #fecdd3; color: #881337; border-color: #fecdd3; }
+    .sidebar button.high-nav { border-color: #fcd34d; color: #fde68a; }
+    .sidebar button.high-nav.active { background: #fde68a; color: #78350f; border-color: #fde68a; }
+    .sidebar button.healthy-nav { border-color: #86efac; color: #bbf7d0; }
+    .sidebar button.healthy-nav.active { background: #bbf7d0; color: #14532d; border-color: #bbf7d0; }
+    .content { flex: 1; min-width: 0; }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 4;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      background: #fff;
+      border-bottom: 2px solid #e5e7eb;
+      padding: 12px 18px;
+    }
+    .topbar .dots {
+      width: 42px;
+      height: 42px;
+      padding: 0;
+      background: #111827;
+      color: #fff;
+      border-color: #111827;
+      font-size: 26px;
+      line-height: 1;
+      font-weight: 700;
+    }
+    main { width: 100%; padding: 18px; }
+    h2 { margin: 0 0 12px; font-size: 24px; }
+    p { margin: 0 0 12px; }
+    .sub { color: var(--muted); font-size: 14px; }
+    .hero, .alert, .okbox, .legend {
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin: 8px 0 16px;
+    }
+    .hero { background: #fff; border: 2px solid var(--line); }
+    .alert { background: var(--red-bg); border: 2px solid var(--red-line); }
+    .alert h2 { color: var(--red); }
+    .okbox { background: var(--green-bg); border: 2px solid var(--green-line); }
+    .okbox h2 { color: var(--green); }
+    .legend { background: #fff; border: 2px solid var(--line); }
+    .legend ul { margin: 0; padding-left: 18px; }
+    .legend li { margin: 6px 0; }
+    .swatch {
+      display: inline-block;
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+      margin-right: 6px;
+      vertical-align: middle;
+    }
+    .swatch.critical { background: #dc2626; }
+    .swatch.exposure { background: #9f1239; }
+    .swatch.access { background: #be123c; }
+    .swatch.high { background: #d97706; }
+    .swatch.healthy { background: #16a34a; }
+    .toolbar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; align-items: center; }
+    input { flex: 1; min-width: 220px; }
+    .download, button.export {
+      display: inline-block;
+      background: var(--blue);
+      color: #fff;
+      border-color: var(--blue);
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .counts { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .count { border-radius: 8px; padding: 8px 12px; font-weight: 800; }
+    .count.red { background: #dc2626; color: #fff; }
+    .count.exposure { background: #9f1239; color: #fff; }
+    .count.access { background: #be123c; color: #fff; }
+    .count.green { background: #16a34a; color: #fff; }
+    .count.amber { background: #d97706; color: #fff; }
+    .table-wrap {
+      overflow: auto;
+      border: 2px solid var(--line);
+      border-radius: 10px;
+      background: #fff;
+      max-height: calc(100vh - 220px);
+    }
+    table {
+      width: 100%;
+      min-width: 1320px;
+      border-collapse: collapse;
+    }
+    table.summary { min-width: 980px; }
+    th, td {
+      border-bottom: 1px solid var(--line);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+      font-size: 14px;
+    }
+    th {
+      position: sticky;
+      top: 0;
+      background: #111827;
+      color: #fff;
+      z-index: 1;
+      white-space: nowrap;
+    }
+    td.id { font-family: Consolas, "Courier New", monospace; min-width: 190px; max-width: 240px; overflow-wrap: anywhere; }
+    td.current { min-width: 170px; overflow-wrap: break-word; }
+    td.finding, td.fix { min-width: 260px; max-width: 340px; overflow-wrap: break-word; }
+    tr.critical { background: var(--red-bg); }
+    tr.exposure, tr.access { background: var(--exposure-bg); }
+    tr.high { background: var(--amber-bg); }
+    tr.medium { background: #fff7ed; }
+    tr.healthy { background: var(--green-bg); }
+    tr.unchecked { background: #f9fafb; }
+    .pill {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 3px 7px;
+      border-radius: 6px;
+      white-space: nowrap;
+      background: #e5e7eb;
+    }
+    .pill.critical { background: #dc2626; color: #fff; }
+    .pill.exposure, .pill.access { background: #9f1239; color: #fff; }
+    .pill.high { background: #d97706; color: #fff; }
+    .pill.medium { background: #fdba74; color: #7c2d12; }
+    .pill.healthy { background: #16a34a; color: #fff; }
+    .files { margin: 0; padding-left: 22px; }
+    .files li { margin: 6px 0; }
+    footer { color: var(--muted); font-size: 14px; margin-top: 16px; }
+    @media (max-width: 860px) {
+      .layout { display: block; }
+      .sidebar { width: 100%; height: auto; position: relative; }
+      .table-wrap { max-height: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <h1>Anannta</h1>
+        <p>theta-webbing-484912-u9<br />Read-only security dashboard</p>
+        <p style="margin-top:10px"><a href="../index.html" style="color:#93c5fd">All projects</a></p>
+      </div>
+      <div class="versions" id="versions"></div>
+      <nav class="nav" id="nav" aria-label="Services"></nav>
+    </aside>
+    <div class="content">
+      <div class="topbar">
+        <button class="dots" id="toggleSidebar" type="button" aria-label="Hide or show sidebar" title="Hide or show sidebar">&#8942;</button>
+        <div id="status" class="sub">Loading service files...</div>
+      </div>
+      <main>
+        <div id="view"></div>
+        <footer>Each service has its own CSV file. Export downloads the table you are viewing. Google Cloud was not changed. Secret values, key material, and database data were not opened.</footer>
+      </main>
+    </div>
+  </div>
+  <script>
+    const SERVICES = [
+      ["overview", "Overview"],
+      ["critical", "Critical"],
+      ["exposure", "Public exposure"],
+      ["high", "High"],
+      ["healthy", "Healthy"],
+      ["fix", "Fix now"],
+      ["iam", "IAM"],
+      ["service-account", "Service accounts"],
+      ["cloudrun", "Cloud Run"],
+      ["vm", "VM"],
+      ["gke", "GKE"],
+      ["firewall", "Firewall"],
+      ["ip", "IP"],
+      ["network", "Network"],
+      ["loadbalancer", "Load balancer"],
+      ["storage", "Storage"],
+      ["database", "Cloud SQL"],
+      ["secret-manager", "Secrets"],
+      ["kms", "KMS"],
+      ["logging", "Logging"],
+      ["api", "APIs"],
+      ["other", "Other"],
+      ["files", "CSV files"]
+    ];
+    const SERVICE_IDS = SERVICES.map(([id]) => id).filter(id => !["overview", "critical", "exposure", "high", "healthy", "fix", "files"].includes(id));
+    const EXPORT_COLS = ["version", "service", "resource_type", "resource_name", "resource_id", "region", "resource_status", "public_access", "principal", "assigned_role", "risk_level", "finding", "evidence", "recommendation", "audit_status"];
+
+    const state = {
+      version: "v1",
+      versions: ["v1"],
+      service: "overview",
+      rows: [],
+      visible: [],
+      query: "",
+      sidebarHidden: false
+    };
+
+    function esc(value) {
+      return String(value ?? "").replace(/[&<>"']/g, (ch) => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[ch]));
+    }
+
+    function renameFinding(text) {
+      const value = String(text || "");
+      if (/^Backdoor risk:/i.test(value)) {
+        const rest = value.replace(/^Backdoor risk:\s*/i, "");
+        if (/owner|ssh key|project-wide ssh/i.test(rest)) return "Unexpected access: " + rest;
+        return "Public exposure: " + rest;
+      }
+      return value.replace(/backdoor risk/gi, "public exposure");
+    }
+
+    function parseCsv(text) {
+      const rows = [];
+      let row = [], cell = "", quoted = false;
+      for (let i = 0; i < text.length; i++) {
+        const ch = text[i], next = text[i + 1];
+        if (quoted) {
+          if (ch === '"' && next === '"') { cell += '"'; i++; }
+          else if (ch === '"') quoted = false;
+          else cell += ch;
+        } else if (ch === '"') quoted = true;
+        else if (ch === ",") { row.push(cell); cell = ""; }
+        else if (ch === "\n") { row.push(cell); rows.push(row); row = []; cell = ""; }
+        else if (ch !== "\r") cell += ch;
+      }
+      if (cell || row.length) { row.push(cell); rows.push(row); }
+      const headers = rows.shift() || [];
+      return rows.filter(item => item.some(Boolean)).map(item => {
+        const obj = {};
+        headers.forEach((header, index) => obj[header] = item[index] || "");
+        obj.finding = renameFinding(obj.finding);
+        obj.evidence = renameFinding(obj.evidence);
+        return obj;
+      });
+    }
+
+    function fileFor(service, version) {
+      if (["overview", "fix", "files", "critical", "exposure", "high", "healthy"].includes(service)) return `csv/anannta-${version}.csv`;
+      return `csv/${service}-${version}.csv`;
+    }
+
+    function isPublicExposure(row) {
+      return /public exposure/i.test(row.finding || "");
+    }
+
+    function isUnexpectedAccess(row) {
+      return /unexpected access/i.test(row.finding || "");
+    }
+
+    function tone(row) {
+      if (row.audit_status === "NOT_CHECKED") return "unchecked";
+      if (isPublicExposure(row)) return "exposure";
+      if (isUnexpectedAccess(row)) return "access";
+      if (row.risk_level === "CRITICAL") return "critical";
+      if (row.audit_status === "PASS") return "healthy";
+      if (row.risk_level === "HIGH") return "high";
+      if (row.risk_level === "MEDIUM") return "medium";
+      return "review";
+    }
+
+    function labelFor(row) {
+      const kind = tone(row);
+      if (kind === "exposure") return "PUBLIC EXPOSURE";
+      if (kind === "access") return "UNEXPECTED ACCESS";
+      if (kind === "critical") return "CRITICAL";
+      if (kind === "healthy") return "HEALTHY";
+      if (kind === "unchecked") return "NOT CHECKED";
+      if (kind === "high") return "HIGH";
+      if (kind === "medium") return "MEDIUM";
+      return row.risk_level || "REVIEW";
+    }
+
+    function csvEscape(value) {
+      const text = String(value ?? "");
+      if (/[",\n]/.test(text)) return `"${text.replace(/"/g, '""')}"`;
+      return text;
+    }
+
+    function downloadText(filename, text) {
+      const blob = new Blob([text], { type: "text/csv;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = filename;
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      URL.revokeObjectURL(url);
+    }
+
+    function exportVisible(filename) {
+      const lines = [EXPORT_COLS.join(",")].concat(state.visible.map(row => EXPORT_COLS.map(col => csvEscape(row[col])).join(",")));
+      downloadText(filename, lines.join("\n"));
+    }
+
+    function navClass(id) {
+      if (id === "critical" || id === "fix") return "critical-nav";
+      if (id === "exposure") return "exposure-nav";
+      if (id === "high") return "high-nav";
+      if (id === "healthy") return "healthy-nav";
+      return "";
+    }
+
+    function renderNav() {
+      document.getElementById("versions").innerHTML = `
+        <label for="versionSelect">Version</label>
+        <select id="versionSelect" aria-label="Select version">
+          ${state.versions.map(version => `<option value="${esc(version)}" ${state.version === version ? "selected" : ""}>Anannta-${esc(version)}</option>`).join("")}
+        </select>
+      `;
+      document.getElementById("nav").innerHTML = SERVICES.map(([id, label]) => {
+        return `<button type="button" data-service="${id}" class="${navClass(id)} ${state.service === id ? "active" : ""}">${label}</button>`;
+      }).join("");
+      document.getElementById("toggleSidebar").setAttribute("aria-expanded", state.sidebarHidden ? "false" : "true");
+      document.body.classList.toggle("sidebar-hidden", state.sidebarHidden);
+    }
+
+    function filteredRows(rows) {
+      const q = state.query.trim().toLowerCase();
+      if (!q) return rows;
+      return rows.filter(row => Object.values(row).join(" ").toLowerCase().includes(q));
+    }
+
+    function resourceTable(rows) {
+      state.visible = rows;
+      if (!rows.length) return "<p>No resources in this table.</p>";
+      return `<div class="table-wrap"><table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Risk</th>
+            <th>Service</th>
+            <th>Type</th>
+            <th>ID</th>
+            <th>Resource status</th>
+            <th>Current</th>
+            <th>Finding</th>
+            <th>How to fix</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${rows.map((row, index) => `
+            <tr class="${tone(row)}">
+              <td>${index + 1}</td>
+              <td><span class="pill ${tone(row)}">${esc(labelFor(row))}</span></td>
+              <td>${esc(row.service || state.service)}</td>
+              <td>${esc(row.resource_type)}</td>
+              <td class="id">${esc(row.resource_id)}</td>
+              <td>${esc(row.resource_status)}</td>
+              <td class="current">${esc(row.resource_name)}</td>
+              <td class="finding">${esc(row.finding)}</td>
+              <td class="fix">${esc(row.audit_status === "PASS" ? "No change needed. This looks healthy." : (row.recommendation || "Review this resource."))}</td>
+            </tr>
+          `).join("")}
+        </tbody>
+      </table></div>`;
+    }
+
+    function counts() {
+      return {
+        critical: state.rows.filter(row => row.risk_level === "CRITICAL").length,
+        exposure: state.rows.filter(isPublicExposure).length,
+        access: state.rows.filter(isUnexpectedAccess).length,
+        healthy: state.rows.filter(row => row.audit_status === "PASS").length,
+        high: state.rows.filter(row => row.risk_level === "HIGH").length
+      };
+    }
+
+    function serviceSummary() {
+      return SERVICE_IDS.map(id => {
+        const rows = state.rows.filter(row => row.service === id);
+        return {
+          id,
+          label: SERVICES.find(([sid]) => sid === id)[1],
+          total: rows.length,
+          critical: rows.filter(row => row.risk_level === "CRITICAL").length,
+          exposure: rows.filter(isPublicExposure).length,
+          access: rows.filter(isUnexpectedAccess).length,
+          high: rows.filter(row => row.risk_level === "HIGH").length,
+          healthy: rows.filter(row => row.audit_status === "PASS").length
+        };
+      });
+    }
+
+    function renderOverview() {
+      const c = counts();
+      const confirmed = state.rows.filter(row => /confirmed backdoor/i.test(row.finding) && !/no confirmed backdoor/i.test(row.finding)).length;
+      const summary = serviceSummary();
+      state.visible = state.rows;
+      document.getElementById("view").innerHTML = `
+        <div class="hero">
+          <h2>Updated Anannta-${esc(state.version)}</h2>
+          <div class="counts">
+            <div class="count red">Critical: ${c.critical}</div>
+            <div class="count exposure">Public exposure: ${c.exposure}</div>
+            <div class="count access">Unexpected access: ${c.access}</div>
+            <div class="count amber">High: ${c.high}</div>
+            <div class="count green">Healthy: ${c.healthy}</div>
+          </div>
+          <p><strong>Resources:</strong> ${state.rows.length} · <strong>Confirmed backdoor:</strong> ${confirmed ? confirmed : "None found in this read-only check"}</p>
+          <div class="toolbar">
+            <button class="export" id="exportBtn" type="button">Export all resources</button>
+            <a class="download" href="csv/anannta-${state.version}.csv" download>Download anannta-${state.version}.csv</a>
+          </div>
+        </div>
+        <div class="legend">
+          <h2>What these names mean</h2>
+          <ul>
+            <li><span class="swatch critical"></span><strong>Critical</strong>. Fix these immediately. Colour: red.</li>
+            <li><span class="swatch exposure"></span><strong>Public exposure</strong>. Open to the internet or to 0.0.0.0/0. Colour: dark red.</li>
+            <li><span class="swatch access"></span><strong>Unexpected access</strong>. External Owner or project-wide SSH keys. This is not a confirmed backdoor. Colour: red.</li>
+            <li><span class="swatch high"></span><strong>High</strong>. Fix these soon. Colour: amber.</li>
+            <li><span class="swatch healthy"></span><strong>Healthy</strong>. Check passed. Colour: green.</li>
+          </ul>
+        </div>
+        <h2>All services</h2>
+        <div class="table-wrap">
+          <table class="summary">
+            <thead>
+              <tr>
+                <th>Service</th>
+                <th>Resources</th>
+                <th>Critical</th>
+                <th>Public exposure</th>
+                <th>Unexpected access</th>
+                <th>High</th>
+                <th>Healthy</th>
+                <th>Export</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${summary.map(item => `
+                <tr class="${item.critical || item.exposure || item.access ? "critical" : item.high ? "high" : item.healthy === item.total && item.total ? "healthy" : ""}">
+                  <td>${esc(item.label)}</td>
+                  <td>${item.total}</td>
+                  <td>${item.critical}</td>
+                  <td>${item.exposure}</td>
+                  <td>${item.access}</td>
+                  <td>${item.high}</td>
+                  <td>${item.healthy}</td>
+                  <td><a class="download" href="csv/${item.id}-${state.version}.csv" download>Export ${esc(item.id)}-${esc(state.version)}.csv</a></td>
+                </tr>
+              `).join("")}
+            </tbody>
+          </table>
+        </div>
+      `;
+      document.getElementById("exportBtn").addEventListener("click", () => exportVisible(`anannta-${state.version}-export.csv`));
+    }
+
+    function renderTablePage(title, intro, rows, exportName, fileHref) {
+      const shown = filteredRows(rows);
+      document.getElementById("view").innerHTML = `
+        <h2>${esc(title)}</h2>
+        <p>${esc(intro)}</p>
+        <div class="toolbar">
+          <input id="search" type="search" placeholder="Search this table" value="${esc(state.query)}" />
+          <button class="export" id="exportBtn" type="button">Export this table</button>
+          ${fileHref ? `<a class="download" href="${fileHref}" download>Download ${fileHref.split("/").pop()}</a>` : ""}
+        </div>
+        <p class="sub">${shown.length} rows</p>
+        ${resourceTable(shown)}
+      `;
+      document.getElementById("exportBtn").addEventListener("click", () => exportVisible(exportName));
+      bindSearch(() => renderTablePage(title, intro, rows, exportName, fileHref));
+    }
+
+    function renderCritical() {
+      renderTablePage(
+        `Critical · ${state.version}`,
+        "Red rows need action now. Public exposure and unexpected access are included here because they are critical.",
+        state.rows.filter(row => row.risk_level === "CRITICAL" || isPublicExposure(row) || isUnexpectedAccess(row)),
+        `anannta-${state.version}-critical.csv`,
+        `csv/anannta-${state.version}.csv`
+      );
+    }
+
+    function renderExposure() {
+      renderTablePage(
+        `Public exposure · ${state.version}`,
+        "Dark red rows are reachable from the internet or open to 0.0.0.0/0. This is not a confirmed backdoor.",
+        state.rows.filter(isPublicExposure),
+        `anannta-${state.version}-public-exposure.csv`,
+        `csv/anannta-${state.version}.csv`
+      );
+    }
+
+    function renderHigh() {
+      renderTablePage(
+        `High · ${state.version}`,
+        "Amber rows are high risk and should be fixed soon.",
+        state.rows.filter(row => row.risk_level === "HIGH"),
+        `anannta-${state.version}-high.csv`,
+        `csv/anannta-${state.version}.csv`
+      );
+    }
+
+    function renderHealthy() {
+      renderTablePage(
+        `Healthy · ${state.version}`,
+        "Green rows passed this check.",
+        state.rows.filter(row => row.audit_status === "PASS"),
+        `anannta-${state.version}-healthy.csv`,
+        `csv/anannta-${state.version}.csv`
+      );
+    }
+
+    function renderFix() {
+      renderTablePage(
+        `Fix now · ${state.version}`,
+        "Critical points from this version.",
+        state.rows.filter(row => row.risk_level === "CRITICAL"),
+        `anannta-${state.version}-fix-now.csv`,
+        `csv/anannta-${state.version}.csv`
+      );
+    }
+
+    function renderFiles() {
+      const version = state.version;
+      const names = [`anannta-${version}.csv`].concat(SERVICE_IDS.map(id => `${id}-${version}.csv`));
+      names.push(`security-summary-${version}.csv`);
+      document.getElementById("view").innerHTML = `
+        <h2>CSV files for ${esc(version)}</h2>
+        <p>Each service is a separate file. Use Export on a table, or download the file here.</p>
+        <div class="table-wrap">
+          <table class="summary">
+            <thead><tr><th>#</th><th>File</th><th>Export</th></tr></thead>
+            <tbody>
+              ${names.map((name, index) => `
+                <tr>
+                  <td>${index + 1}</td>
+                  <td>${esc(name)}</td>
+                  <td><a class="download" href="csv/${name}" download>Export ${esc(name)}</a></td>
+                </tr>
+              `).join("")}
+            </tbody>
+          </table>
+        </div>
+      `;
+    }
+
+    function renderService() {
+      const label = SERVICES.find(([id]) => id === state.service)[1];
+      const file = fileFor(state.service, state.version);
+      renderTablePage(
+        `${label} · ${state.version}`,
+        `Table loaded from ${file}.`,
+        state.rows,
+        file.split("/").pop(),
+        file
+      );
+    }
+
+    function bindSearch(rerender) {
+      const input = document.getElementById("search");
+      if (!input) return;
+      input.addEventListener("input", (event) => {
+        state.query = event.target.value;
+        rerender();
+        const next = document.getElementById("search");
+        next.focus();
+        next.setSelectionRange(next.value.length, next.value.length);
+      });
+    }
+
+    function render() {
+      renderNav();
+      if (state.service === "overview") renderOverview();
+      else if (state.service === "critical") renderCritical();
+      else if (state.service === "exposure") renderExposure();
+      else if (state.service === "high") renderHigh();
+      else if (state.service === "healthy") renderHealthy();
+      else if (state.service === "fix") renderFix();
+      else if (state.service === "files") renderFiles();
+      else renderService();
+    }
+
+    async function load() {
+      const file = fileFor(state.service, state.version);
+      document.getElementById("status").textContent = "Loading " + file;
+      try {
+        const response = await fetch(file);
+        if (!response.ok) throw new Error("Could not load " + file);
+        state.rows = parseCsv(await response.text());
+        document.getElementById("status").textContent = file + " · " + state.rows.length + " rows · updated " + state.version;
+        render();
+      } catch (error) {
+        document.getElementById("status").textContent = error.message + ". Open this dashboard through the local web server.";
+        renderNav();
+      }
+    }
+
+    async function loadManifest() {
+      try {
+        const response = await fetch("csv/manifest.json");
+        if (!response.ok) return;
+        const manifest = await response.json();
+        if (Array.isArray(manifest.versions) && manifest.versions.length) state.versions = manifest.versions;
+        if (manifest.current) state.version = manifest.current;
+      } catch (error) {
+        state.version = "v1";
+      }
+    }
+
+    document.getElementById("versions").addEventListener("change", (event) => {
+      const select = event.target.closest("#versionSelect");
+      if (!select) return;
+      state.version = select.value;
+      state.query = "";
+      load();
+    });
+    document.getElementById("nav").addEventListener("click", (event) => {
+      const button = event.target.closest("button");
+      if (!button) return;
+      state.service = button.dataset.service;
+      state.query = "";
+      load();
+    });
+    document.getElementById("toggleSidebar").addEventListener("click", () => {
+      state.sidebarHidden = !state.sidebarHidden;
+      renderNav();
+    });
+
+    loadManifest().then(load);
+  </script>
+</body>
+</html>

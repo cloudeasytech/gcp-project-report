@@ -1,0 +1,107 @@
+version,service,resource_type,resource_name,resource_id,region,resource_status,public_access,principal,assigned_role,risk_level,finding,evidence,recommendation,audit_status
+v1,network,Network,anexa-oracle-vpc,4743164651236281868,global,ACTIVE,n/a,,,INFO,Custom VPC,,Prefer custom VPC; enable flow logs; avoid unused default subnets.,PASS
+v1,network,Network,default,1285246366282900588,global,ACTIVE,n/a,,,MEDIUM,Auto-mode default VPC,,Prefer custom VPC; enable flow logs; avoid unused default subnets.,REVIEW
+v1,network,Network,default@us-central1,1598397272262403174,us-central1,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@europe-west1,8006345446893511782,europe-west1,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@us-west1,1014581083521901669,us-west1,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@asia-east1,923054419911074917,asia-east1,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@us-east1,7471917263183373413,us-east1,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@asia-northeast1,5607492893660374117,asia-northeast1,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@asia-southeast1,8049565883181786213,asia-southeast1,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@us-east4,7241574890038846566,us-east4,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@australia-southeast1,2324589990482764901,australia-southeast1,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@europe-west2,3749104598160729189,europe-west2,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@europe-west3,2832322534381675621,europe-west3,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@southamerica-east1,5721486677225464933,southamerica-east1,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,anant-dex-backend@asia-south1,6765918501886748233,asia-south1,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,anexa-oracle-subnet@asia-south1,2902660303204437990,asia-south1,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@asia-south1,8235066654567392357,asia-south1,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,gke-anexa-gke-prod-726420bd-pe-subnet@asia-south1,304105523196906314,asia-south1,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,prod-anexa-admin-proxy@asia-south1,7730485663132198614,asia-south1,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@northamerica-northeast1,5827820021545919590,northamerica-northeast1,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@europe-west4,5056112572817171557,europe-west4,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@europe-north1,8784610090912539749,europe-north1,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@us-west2,8149509450037159013,us-west2,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@asia-east2,5363381070113236069,asia-east2,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@europe-west6,6377683789436904549,europe-west6,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@asia-northeast2,4003035305357042789,asia-northeast2,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@asia-northeast3,9214866707601384549,asia-northeast3,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@us-west3,5946701997584901222,us-west3,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@us-west4,5357656243779888230,us-west4,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@asia-southeast2,7287913932145517669,asia-southeast2,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@europe-central2,8282493332717266021,europe-central2,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@northamerica-northeast2,5140912712052073574,northamerica-northeast2,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@asia-south2,7508823848438424677,asia-south2,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@australia-southeast2,7058886136821146725,australia-southeast2,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@southamerica-west1,7634765612545696869,southamerica-west1,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@europe-west8,3608263399230104677,europe-west8,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@europe-west9,5269397689504064613,europe-west9,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@us-east5,5009325574211462246,us-east5,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@europe-southwest1,7125471358408418405,europe-southwest1,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@us-south1,2063984182553961574,us-south1,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@me-west1,633768345092973669,me-west1,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@europe-west12,5542439167216542821,europe-west12,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@me-central1,8903383172350698597,me-central1,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@europe-west10,25126970503685221,europe-west10,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@me-central2,3659260797225300979,me-central2,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@africa-south1,9214891511037518949,africa-south1,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@northamerica-south1,6049851448289092710,northamerica-south1,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@europe-north2,3924768206516348005,europe-north2,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default@asia-southeast3,2915719653829862501,asia-southeast3,ACTIVE,n/a,,,LOW,VPC flow logs disabled,,Enable VPC flow logs on production subnets; enable Private Google Access where needed.,FAIL
+v1,network,Network,default-route-550caa4977775bce,59434580802850311,global,ACTIVE,yes,,,INFO,Default internet route,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-e3997fe1eb1cfa65,8889477227887420520,global,ACTIVE,yes,,,INFO,Default internet route,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-080708149d2f7bff,1929364943831262308,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-0980c08e78aaedc9,4475982883355845732,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-0bdc0c15f7809b6a,2747506044156765762,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-1120e929b189720a,8154754635897726050,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-1610a42812c80817,3384075791530157156,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-19543ce71455658a,7614886386480931937,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-21336bae93d8151f,5296996732736332900,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-239cd7438d1f5433,8687881006430512227,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-23a1f691be8a7705,6289767904831824992,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-2643853ae8d02199,2565666483331953614,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-394a0b54afb0bd8f,8303976406944539746,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-3be155b19ec1b8e7,390762643128280163,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-4245dbd7174702f8,6106334369925260387,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-47649689cd60c54e,537654780964070500,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-4ad972ef89b4c6a4,4604020277924515406,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-53bf6c5764c0a8c9,7565540527964644450,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-54cb8d3fef56a6df,3577560597881381985,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-56d2f2bb8932cdd8,2346855461673674415,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-629d5a947c1e3cf4,3640071454577878112,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-6eb85660743a9798,8085693498808296544,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-775c3ccd968d4012,3479667362463010813,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-7896a299cfdba353,5036138569709085795,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-7a68dd8bd971d09d,6213819886467507327,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-7d00965edf2655aa,7765382173630319428,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-8ab911445009d175,3827315823771870306,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-8b6707c363934464,8507855953275085924,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-8f57f842dd50e86f,2820898428180456546,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-90fca8f203c94bac,3301679025799783524,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-943ec4381e6040b0,3056530066434909282,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-9531503ef0182e65,7613393056416883811,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-98b19692285cd0b3,511276869948499042,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-98ca6686a71542b1,1920953989116421216,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-a2a0707703fba6a1,5208032605528089697,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-a8feea6477755371,4460686176942515298,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-ae20c0c7a76e9b14,3587128320433022048,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-b8c40c48452a3a26,5108558727706272866,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-bb4dc3025f6e9931,5904799884328264831,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-bc5d084a4f0a1cc3,1124837309236601956,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-bd2acb0aef87ff8c,1309287982593172607,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-c8b16d25537c488a,2205925498702750816,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-c90a1474ca02d679,1678572599302906977,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-cdbcb2a4b42c95e7,6075078054666265699,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-d06ec7804ab397a4,7300082377653970016,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-de8716e9cf244ac6,5730763531706917989,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-f4f0e01c8986fa04,8332339881341052031,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-f511aaf0a0c4f8c5,1250822907780097124,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-f7129e11467cdd21,9021029370334504035,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,default-route-r-ff4c4dab2554ab86,4251185428954571875,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,peering-route-1244f2484a214943,3969027702720261137,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,peering-route-b793c70f89958ddd,7679749549470212524,global,ACTIVE,no,,,INFO,Route inventoried,,Review custom routes for unexpected next hops.,PASS
+v1,network,Network,anant-dex-backend-router,817390132661577262,asia-south1,ACTIVE,yes,,,LOW,Cloud Router/NAT inventoried,,Enable NAT logging for production egress.,REVIEW
+v1,network,Network,anexa-oracle-service-router,1115220886000029626,asia-south1,ACTIVE,yes,,,LOW,Cloud Router/NAT inventoried,,Enable NAT logging for production egress.,REVIEW
+v1,network,Network,prod-anexa-oracle-router,4086335117975522255,asia-south1,ACTIVE,no,,,LOW,Cloud Router/NAT inventoried,,Enable NAT logging for production egress.,REVIEW
+v1,network,Network,trading-algo-router,7904478915765490193,asia-south1,ACTIVE,yes,,,LOW,Cloud Router/NAT inventoried,,Enable NAT logging for production egress.,REVIEW
+v1,network,DNS,managed-zones,none,global,NONE,n/a,,,INFO,No Cloud DNS managed zones in project,,Confirm DNS is hosted elsewhere and protected.,PASS

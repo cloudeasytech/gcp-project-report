@@ -1,0 +1,87 @@
+version,service,resource_type,resource_name,resource_id,region,resource_status,public_access,principal,assigned_role,risk_level,finding,evidence,recommendation,audit_status
+v1,api,Cloud Functions,cloud-functions,cloud-functions,global,UNKNOWN,unknown,,,MEDIUM,Resource or control could not be inspected,,This was not checked. Get read access and audit it before treating it as safe.,NOT_CHECKED
+v1,api,API,analyticshub.googleapis.com,analyticshub.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,artifactregistry.googleapis.com,artifactregistry.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,autoscaling.googleapis.com,autoscaling.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,backupdr.googleapis.com,backupdr.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,bigquery.googleapis.com,bigquery.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,bigqueryconnection.googleapis.com,bigqueryconnection.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,bigquerydatapolicy.googleapis.com,bigquerydatapolicy.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,bigquerydatatransfer.googleapis.com,bigquerydatatransfer.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,bigquerymigration.googleapis.com,bigquerymigration.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,bigqueryreservation.googleapis.com,bigqueryreservation.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,bigquerystorage.googleapis.com,bigquerystorage.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,binaryauthorization.googleapis.com,binaryauthorization.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,certificatemanager.googleapis.com,certificatemanager.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,cloudapis.googleapis.com,cloudapis.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,cloudbuild.googleapis.com,cloudbuild.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,cloudkms.googleapis.com,cloudkms.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,cloudresourcemanager.googleapis.com,cloudresourcemanager.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,cloudtrace.googleapis.com,cloudtrace.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,compute.googleapis.com,compute.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,container.googleapis.com,container.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,containeranalysis.googleapis.com,containeranalysis.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,containerfilesystem.googleapis.com,containerfilesystem.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,containerregistry.googleapis.com,containerregistry.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,containerscanning.googleapis.com,containerscanning.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,dataform.googleapis.com,dataform.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,dataplex.googleapis.com,dataplex.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,datastore.googleapis.com,datastore.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,deploymentmanager.googleapis.com,deploymentmanager.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,developerconnect.googleapis.com,developerconnect.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,dns.googleapis.com,dns.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,file.googleapis.com,file.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,gkebackup.googleapis.com,gkebackup.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,iam.googleapis.com,iam.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,iamcredentials.googleapis.com,iamcredentials.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,iap.googleapis.com,iap.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,logging.googleapis.com,logging.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,monitoring.googleapis.com,monitoring.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,networkconnectivity.googleapis.com,networkconnectivity.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,osconfig.googleapis.com,osconfig.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,oslogin.googleapis.com,oslogin.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,privilegedaccessmanager.googleapis.com,privilegedaccessmanager.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,pubsub.googleapis.com,pubsub.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,run.googleapis.com,run.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,secretmanager.googleapis.com,secretmanager.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,servicemanagement.googleapis.com,servicemanagement.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,servicenetworking.googleapis.com,servicenetworking.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,serviceusage.googleapis.com,serviceusage.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,sql-component.googleapis.com,sql-component.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,sqladmin.googleapis.com,sqladmin.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,storage-api.googleapis.com,storage-api.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,storage-component.googleapis.com,storage-component.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,storage.googleapis.com,storage.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,sts.googleapis.com,sts.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,telemetry.googleapis.com,telemetry.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,API,vpcaccess.googleapis.com,vpcaccess.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,,Disable unused APIs after review.,PASS
+v1,api,Artifact Registry,anant-dex-backend-prod,projects/anexa-487006/locations/asia-south1/repositories/anant-dex-backend-prod,asia-south1,ACTIVE,no,,,INFO,Artifact Registry repository inventoried; no allUsers IAM observed in checked policies,,Keep repositories private; scan images.,PASS
+v1,api,Artifact Registry,anant-dex-dev,projects/anexa-487006/locations/asia-south1/repositories/anant-dex-dev,asia-south1,ACTIVE,no,,,INFO,Artifact Registry repository inventoried; no allUsers IAM observed in checked policies,,Keep repositories private; scan images.,PASS
+v1,api,Artifact Registry,anant-dex-frontend-prod,projects/anexa-487006/locations/asia-south1/repositories/anant-dex-frontend-prod,asia-south1,ACTIVE,no,,,INFO,Artifact Registry repository inventoried; no allUsers IAM observed in checked policies,,Keep repositories private; scan images.,PASS
+v1,api,Artifact Registry,anantax-images,projects/anexa-487006/locations/asia-south1/repositories/anantax-images,asia-south1,ACTIVE,no,,,INFO,Artifact Registry repository inventoried; no allUsers IAM observed in checked policies,,Keep repositories private; scan images.,PASS
+v1,api,Artifact Registry,anantx-dex-frontend-dev,projects/anexa-487006/locations/asia-south1/repositories/anantx-dex-frontend-dev,asia-south1,ACTIVE,no,,,INFO,Artifact Registry repository inventoried; no allUsers IAM observed in checked policies,,Keep repositories private; scan images.,PASS
+v1,api,Artifact Registry,anexa-anannt-tracking-bot,projects/anexa-487006/locations/asia-south1/repositories/anexa-anannt-tracking-bot,asia-south1,ACTIVE,no,,,INFO,Artifact Registry repository inventoried; no allUsers IAM observed in checked policies,,Keep repositories private; scan images.,PASS
+v1,api,Artifact Registry,anexa-oracle-registry,projects/anexa-487006/locations/asia-south1/repositories/anexa-oracle-registry,asia-south1,ACTIVE,no,,,INFO,Artifact Registry repository inventoried; no allUsers IAM observed in checked policies,,Keep repositories private; scan images.,PASS
+v1,api,Artifact Registry,anexa-pubsub-dev,projects/anexa-487006/locations/asia-south1/repositories/anexa-pubsub-dev,asia-south1,ACTIVE,no,,,INFO,Artifact Registry repository inventoried; no allUsers IAM observed in checked policies,,Keep repositories private; scan images.,PASS
+v1,api,Artifact Registry,leaders-dashboard-backend,projects/anexa-487006/locations/asia-south1/repositories/leaders-dashboard-backend,asia-south1,ACTIVE,no,,,INFO,Artifact Registry repository inventoried; no allUsers IAM observed in checked policies,,Keep repositories private; scan images.,PASS
+v1,api,Artifact Registry,leaders-dashboard-frontend,projects/anexa-487006/locations/asia-south1/repositories/leaders-dashboard-frontend,asia-south1,ACTIVE,no,,,INFO,Artifact Registry repository inventoried; no allUsers IAM observed in checked policies,,Keep repositories private; scan images.,PASS
+v1,api,Artifact Registry,mainnet-ananta-dex-dev,projects/anexa-487006/locations/asia-south1/repositories/mainnet-ananta-dex-dev,asia-south1,ACTIVE,no,,,INFO,Artifact Registry repository inventoried; no allUsers IAM observed in checked policies,,Keep repositories private; scan images.,PASS
+v1,api,Artifact Registry,manual-trade-backend-prod,projects/anexa-487006/locations/asia-south1/repositories/manual-trade-backend-prod,asia-south1,ACTIVE,no,,,INFO,Artifact Registry repository inventoried; no allUsers IAM observed in checked policies,,Keep repositories private; scan images.,PASS
+v1,api,Artifact Registry,manual-trade-frontend-prod,projects/anexa-487006/locations/asia-south1/repositories/manual-trade-frontend-prod,asia-south1,ACTIVE,no,,,INFO,Artifact Registry repository inventoried; no allUsers IAM observed in checked policies,,Keep repositories private; scan images.,PASS
+v1,api,Artifact Registry,prod-anexa-admin,projects/anexa-487006/locations/asia-south1/repositories/prod-anexa-admin,asia-south1,ACTIVE,no,,,INFO,Artifact Registry repository inventoried; no allUsers IAM observed in checked policies,,Keep repositories private; scan images.,PASS
+v1,api,Artifact Registry,prod-anexa-backend-images,projects/anexa-487006/locations/asia-south1/repositories/prod-anexa-backend-images,asia-south1,ACTIVE,no,,,INFO,Artifact Registry repository inventoried; no allUsers IAM observed in checked policies,,Keep repositories private; scan images.,PASS
+v1,api,Artifact Registry,prod-anexa-frontend-images,projects/anexa-487006/locations/asia-south1/repositories/prod-anexa-frontend-images,asia-south1,ACTIVE,no,,,INFO,Artifact Registry repository inventoried; no allUsers IAM observed in checked policies,,Keep repositories private; scan images.,PASS
+v1,api,Artifact Registry,prod-anexa-oracle-service,projects/anexa-487006/locations/asia-south1/repositories/prod-anexa-oracle-service,asia-south1,ACTIVE,no,,,INFO,Artifact Registry repository inventoried; no allUsers IAM observed in checked policies,,Keep repositories private; scan images.,PASS
+v1,api,Artifact Registry,staging-anexa-backend,projects/anexa-487006/locations/asia-south1/repositories/staging-anexa-backend,asia-south1,ACTIVE,no,,,INFO,Artifact Registry repository inventoried; no allUsers IAM observed in checked policies,,Keep repositories private; scan images.,PASS
+v1,api,Artifact Registry,trading-algo,projects/anexa-487006/locations/asia-south1/repositories/trading-algo,asia-south1,ACTIVE,no,,,INFO,Artifact Registry repository inventoried; no allUsers IAM observed in checked policies,,Keep repositories private; scan images.,PASS
+v1,api,Artifact Registry,anantax-swap-frontend,projects/anexa-487006/locations/europe-west1/repositories/anantax-swap-frontend,europe-west1,ACTIVE,no,,,INFO,Artifact Registry repository inventoried; no allUsers IAM observed in checked policies,,Keep repositories private; scan images.,PASS
+v1,api,Artifact Registry,cloud-run-source-deploy,projects/anexa-487006/locations/europe-west1/repositories/cloud-run-source-deploy,europe-west1,ACTIVE,no,,,INFO,Artifact Registry repository inventoried; no allUsers IAM observed in checked policies,,Keep repositories private; scan images.,PASS
+v1,api,Artifact Registry,leaders-dashboard-backend,projects/anexa-487006/locations/europe-west1/repositories/leaders-dashboard-backend,europe-west1,ACTIVE,no,,,INFO,Artifact Registry repository inventoried; no allUsers IAM observed in checked policies,,Keep repositories private; scan images.,PASS
+v1,api,Artifact Registry,leaders-dashboard-frontend,projects/anexa-487006/locations/europe-west1/repositories/leaders-dashboard-frontend,europe-west1,ACTIVE,no,,,INFO,Artifact Registry repository inventoried; no allUsers IAM observed in checked policies,,Keep repositories private; scan images.,PASS
+v1,api,Artifact Registry,prod-anexa-admin-frontend,projects/anexa-487006/locations/europe-west1/repositories/prod-anexa-admin-frontend,europe-west1,ACTIVE,no,,,INFO,Artifact Registry repository inventoried; no allUsers IAM observed in checked policies,,Keep repositories private; scan images.,PASS
+v1,api,Pub/Sub,container-analysis-notes-v1beta1,projects/anexa-487006/topics/container-analysis-notes-v1beta1,global,ACTIVE,unknown,,,INFO,Pub/Sub topic inventoried,,Review topic IAM for public publishers/subscribers.,REVIEW
+v1,api,Pub/Sub,container-analysis-occurrences-v1beta1,projects/anexa-487006/topics/container-analysis-occurrences-v1beta1,global,ACTIVE,unknown,,,INFO,Pub/Sub topic inventoried,,Review topic IAM for public publishers/subscribers.,REVIEW
+v1,api,Pub/Sub,container-analysis-notes-v1,projects/anexa-487006/topics/container-analysis-notes-v1,global,ACTIVE,unknown,,,INFO,Pub/Sub topic inventoried,,Review topic IAM for public publishers/subscribers.,REVIEW
+v1,api,Pub/Sub,container-analysis-occurrences-v1,projects/anexa-487006/topics/container-analysis-occurrences-v1,global,ACTIVE,unknown,,,INFO,Pub/Sub topic inventoried,,Review topic IAM for public publishers/subscribers.,REVIEW
+v1,api,Pub/Sub,anexaEventsDev,projects/anexa-487006/topics/anexaEventsDev,global,ACTIVE,unknown,,,INFO,Pub/Sub topic inventoried,,Review topic IAM for public publishers/subscribers.,REVIEW
+v1,api,Pub/Sub,anexaEventsDev-dead-letter,projects/anexa-487006/topics/anexaEventsDev-dead-letter,global,ACTIVE,unknown,,,INFO,Pub/Sub topic inventoried,,Review topic IAM for public publishers/subscribers.,REVIEW

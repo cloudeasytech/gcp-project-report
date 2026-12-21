@@ -1,0 +1,49 @@
+{
+  "project": "Aumai",
+  "project_id": "aumai-496908",
+  "current": "v1",
+  "next": "v2",
+  "versions": [
+    "v1"
+  ],
+  "services": [
+    "iam",
+    "service-account",
+    "cloudrun",
+    "vm",
+    "gke",
+    "firewall",
+    "ip",
+    "network",
+    "loadbalancer",
+    "storage",
+    "database",
+    "secret-manager",
+    "kms",
+    "logging",
+    "api",
+    "other"
+  ],
+  "files": {
+    "v1": [
+      "aumai-v1.csv",
+      "security-summary-v1.csv",
+      "iam-v1.csv",
+      "service-account-v1.csv",
+      "cloudrun-v1.csv",
+      "vm-v1.csv",
+      "gke-v1.csv",
+      "firewall-v1.csv",
+      "ip-v1.csv",
+      "network-v1.csv",
+      "loadbalancer-v1.csv",
+      "storage-v1.csv",
+      "database-v1.csv",
+      "secret-manager-v1.csv",
+      "kms-v1.csv",
+      "logging-v1.csv",
+      "api-v1.csv",
+      "other-v1.csv"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+version,service,resource_type,resource_name,resource_id,region,resource_status,public_access,principal,assigned_role,risk_level,finding,evidence,recommendation,audit_status
+v1,ip,External IP,anant-dex-backend-ip,1911031588115967244,global,IN_USE,yes,,,INFO,Address inventoried,,Release unused external IPs.,PASS
+v1,ip,External IP,anexa-gke-gateway-ip,1635902550142274635,global,IN_USE,yes,,,INFO,Address inventoried,,Release unused external IPs.,PASS
+v1,ip,External IP,cloudbuild-worker-pool-range,3488393885608274983,global,RESERVED,no,,,INFO,Address inventoried,,Release unused external IPs.,PASS
+v1,ip,External IP,google-managed-services-default,6527685968875708651,global,RESERVED,no,,,INFO,Address inventoried,,Release unused external IPs.,PASS
+v1,ip,External IP,mainnet-ananta-dex-dev-ip,8411109362454344690,global,IN_USE,yes,,,INFO,Address inventoried,,Release unused external IPs.,PASS
+v1,ip,External IP,anant-dex-backend-egress,7323542021551154767,asia-south1,IN_USE,yes,,,INFO,Address inventoried,,Release unused external IPs.,PASS
+v1,ip,External IP,anant-dex-prod-node-ip,2921482185635448166,asia-south1,IN_USE,yes,,,INFO,Address inventoried,,Release unused external IPs.,PASS
+v1,ip,External IP,ananta-exchange-production,1992755096255311626,asia-south1,IN_USE,yes,,,MEDIUM,Address user reference points to missing VM name ananta-exchange-production,,Confirm VM rename to github-action-runner and stale references.,REVIEW
+v1,ip,External IP,anexa-development,7510669387256787062,asia-south1,IN_USE,yes,,,INFO,Address inventoried,,Release unused external IPs.,PASS
+v1,ip,External IP,anexa-dex-prod-static-ip,3107204852204570245,asia-south1,RESERVED,yes,,,MEDIUM,Unused reserved external IP,,Release unused external IPs.,FAIL
+v1,ip,External IP,prod-anexa-admin,7355572607745173918,asia-south1,IN_USE,yes,,,INFO,Address inventoried,,Release unused external IPs.,PASS
+v1,ip,External IP,prod-anexa-oracle-egress-ip,2033433453061639155,asia-south1,IN_USE,yes,,,INFO,Address inventoried,,Release unused external IPs.,PASS
+v1,ip,External IP,serverless-ipv4-1787654513297069471,2038318905346281374,asia-south1,RESERVED,no,,,INFO,Address inventoried,,Release unused external IPs.,PASS
+v1,ip,External IP,serverless-ipv4-1788762324954272750,2074359393267476026,asia-south1,RESERVED,no,,,INFO,Address inventoried,,Release unused external IPs.,PASS
+v1,ip,External IP,serverless-ipv4-cloudrun-1795563369492357075,2453395651643023750,asia-south1,RESERVED,no,,,INFO,Address inventoried,,Release unused external IPs.,PASS
+v1,ip,External IP,trading-algo-static-ip,2030685550176130312,asia-south1,IN_USE,yes,,,INFO,Address inventoried,,Release unused external IPs.,PASS
+v1,ip,External IP,gke-node-l7rx-ephemeral-or-static,8.231.84.98,asia-south1,IN_USE,yes,,,HIGH,GKE node has external IP,,Eliminate public endpoints that are not required.,FAIL
+v1,ip,External IP,anexa-development-vm,35.200.255.91,asia-south1,IN_USE,yes,,,HIGH,Development VM external IP,,Eliminate public endpoints that are not required.,FAIL
+v1,ip,External IP,github-action-runner-vm,8.231.95.173,asia-south1,IN_USE,yes,,,HIGH,Runner VM external IP,,Eliminate public endpoints that are not required.,FAIL
+v1,ip,External IP,gke-control-plane,34.100.150.96,asia-south1,IN_USE,yes,,,HIGH,Public GKE API endpoint,,Eliminate public endpoints that are not required.,FAIL
+v1,ip,External IP,cloudsql-anexa-development,34.93.209.53,asia-south1,IN_USE,yes,,,HIGH,Cloud SQL public IP,,Eliminate public endpoints that are not required.,FAIL
+v1,ip,External IP,cloudsql-anexa-prod,34.14.208.71,asia-south1,IN_USE,yes,,,HIGH,Cloud SQL public IP,,Eliminate public endpoints that are not required.,FAIL

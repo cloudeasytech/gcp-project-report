@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GCP security reports</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f8fafc;
+      color: #111827;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 18px 22px;
+      background: #111827;
+      color: #fff;
+    }
+    header h1 { margin: 0; font-size: 24px; }
+    header p { margin: 4px 0 0; color: #d1d5db; }
+    .dots {
+      width: 44px;
+      height: 44px;
+      border: 2px solid #374151;
+      border-radius: 10px;
+      background: #1f2937;
+      color: #fff;
+      font-size: 28px;
+      line-height: 1;
+      cursor: pointer;
+    }
+    main { padding: 22px; }
+    .hint { margin: 0 0 16px; color: #374151; }
+    .boxes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+    .boxes.hidden { display: none; }
+    a.box {
+      display: block;
+      min-height: 140px;
+      padding: 20px;
+      background: #fff;
+      border: 2px solid #d1d5db;
+      border-radius: 14px;
+      text-decoration: none;
+      color: inherit;
+    }
+    a.box:hover, a.box:focus { border-color: #1d4ed8; }
+    a.box strong {
+      display: block;
+      font-size: 26px;
+      margin-bottom: 8px;
+    }
+    a.box span { color: #374151; }
+    .empty {
+      display: none;
+      margin-top: 8px;
+      color: #374151;
+    }
+    .empty.show { display: block; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Projects</h1>
+      <p>Click a project box to open its dashboard.</p>
+    </div>
+    <button class="dots" id="toggleBoxes" type="button" aria-label="Hide or show project boxes" aria-expanded="true" title="Hide or show project boxes">&#8942;</button>
+  </header>
+  <main>
+    <p class="hint" id="hint">Project boxes are visible.</p>
+    <div class="boxes" id="projectBoxes">
+      <a class="box" href="anexa-report/index.html">
+        <strong>Anexa</strong>
+        <span>anexa-487006</span>
+      </a>
+      <a class="box" href="aumai-report/index.html">
+        <strong>Aumai</strong>
+        <span>aumai-496908</span>
+      </a>
+      <a class="box" href="stepmint-report/index.html">
+        <strong>Stepmint</strong>
+        <span>stepmint-485118</span>
+      </a>
+      <a class="box" href="anannta-report/index.html">
+        <strong>Anannta</strong>
+        <span>theta-webbing-484912-u9</span>
+      </a>
+    </div>
+    <p class="empty" id="hiddenNote">Project boxes are hidden. Click the 3-dot button to show them.</p>
+  </main>
+  <script>
+    const boxes = document.getElementById("projectBoxes");
+    const button = document.getElementById("toggleBoxes");
+    const hint = document.getElementById("hint");
+    const note = document.getElementById("hiddenNote");
+    button.addEventListener("click", () => {
+      const hidden = boxes.classList.toggle("hidden");
+      button.setAttribute("aria-expanded", hidden ? "false" : "true");
+      hint.textContent = hidden ? "Project boxes are hidden." : "Project boxes are visible.";
+      note.classList.toggle("show", hidden);
+    });
+  </script>
+</body>
+</html>

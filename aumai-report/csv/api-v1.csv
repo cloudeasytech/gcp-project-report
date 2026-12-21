@@ -1,0 +1,56 @@
+version,service,resource_type,resource_name,resource_id,region,resource_status,public_access,principal,assigned_role,risk_level,finding,evidence,recommendation,audit_status
+v1,api,cloud_functions,cloud-functions,projects/aumai-496908,global,NOT_CHECKED,n/a,,,INFO,cloud-functions was not checked,"API [cloudfunctions.googleapis.com] not enabled on project [aumai-496908]. Would
+ you like to enable and retry (this will take a few minutes)? (y/N)?  
+ERROR: (gcloud.functions.list) [divyanshu.espsof; API was not enabled",Do not enable APIs during this read-only review. Check later with an authorized admin.,NOT_CHECKED
+v1,api,enabled_api,analyticshub.googleapis.com,analyticshub.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Analytics Hub API,Disable unused APIs.,PASS
+v1,api,enabled_api,artifactregistry.googleapis.com,artifactregistry.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Artifact Registry API,Disable unused APIs.,PASS
+v1,api,enabled_api,autoscaling.googleapis.com,autoscaling.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud Autoscaling API,Disable unused APIs.,PASS
+v1,api,enabled_api,bigquery.googleapis.com,bigquery.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=BigQuery API,Disable unused APIs.,PASS
+v1,api,enabled_api,bigqueryconnection.googleapis.com,bigqueryconnection.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=BigQuery Connection API,Disable unused APIs.,PASS
+v1,api,enabled_api,bigquerydatapolicy.googleapis.com,bigquerydatapolicy.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=BigQuery Data Policy API,Disable unused APIs.,PASS
+v1,api,enabled_api,bigquerydatatransfer.googleapis.com,bigquerydatatransfer.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=BigQuery Data Transfer API,Disable unused APIs.,PASS
+v1,api,enabled_api,bigquerymigration.googleapis.com,bigquerymigration.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=BigQuery Migration API,Disable unused APIs.,PASS
+v1,api,enabled_api,bigqueryreservation.googleapis.com,bigqueryreservation.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=BigQuery Reservation API,Disable unused APIs.,PASS
+v1,api,enabled_api,bigquerystorage.googleapis.com,bigquerystorage.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=BigQuery Storage API,Disable unused APIs.,PASS
+v1,api,enabled_api,cloudapis.googleapis.com,cloudapis.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Google Cloud APIs,Disable unused APIs.,PASS
+v1,api,enabled_api,cloudbuild.googleapis.com,cloudbuild.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud Build API,Disable unused APIs.,PASS
+v1,api,enabled_api,cloudkms.googleapis.com,cloudkms.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud Key Management Service (KMS) API,Disable unused APIs.,PASS
+v1,api,enabled_api,cloudresourcemanager.googleapis.com,cloudresourcemanager.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud Resource Manager API,Disable unused APIs.,PASS
+v1,api,enabled_api,cloudscheduler.googleapis.com,cloudscheduler.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud Scheduler API,Disable unused APIs.,PASS
+v1,api,enabled_api,cloudtrace.googleapis.com,cloudtrace.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud Trace API,Disable unused APIs.,PASS
+v1,api,enabled_api,compute.googleapis.com,compute.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Compute Engine API,Disable unused APIs.,PASS
+v1,api,enabled_api,container.googleapis.com,container.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Kubernetes Engine API,Disable unused APIs.,PASS
+v1,api,enabled_api,containerfilesystem.googleapis.com,containerfilesystem.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Container File System API,Disable unused APIs.,PASS
+v1,api,enabled_api,containerregistry.googleapis.com,containerregistry.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Container Registry API,Disable unused APIs.,PASS
+v1,api,enabled_api,dataform.googleapis.com,dataform.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Dataform API,Disable unused APIs.,PASS
+v1,api,enabled_api,dataplex.googleapis.com,dataplex.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud Dataplex API,Disable unused APIs.,PASS
+v1,api,enabled_api,datastore.googleapis.com,datastore.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud Datastore API,Disable unused APIs.,PASS
+v1,api,enabled_api,deploymentmanager.googleapis.com,deploymentmanager.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud Deployment Manager V2 API,Disable unused APIs.,PASS
+v1,api,enabled_api,dns.googleapis.com,dns.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud DNS API,Disable unused APIs.,PASS
+v1,api,enabled_api,file.googleapis.com,file.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud Filestore API,Disable unused APIs.,PASS
+v1,api,enabled_api,gkebackup.googleapis.com,gkebackup.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Backup for GKE API,Disable unused APIs.,PASS
+v1,api,enabled_api,iam.googleapis.com,iam.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Identity and Access Management (IAM) API,Disable unused APIs.,PASS
+v1,api,enabled_api,iamcredentials.googleapis.com,iamcredentials.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=IAM Service Account Credentials API,Disable unused APIs.,PASS
+v1,api,enabled_api,logging.googleapis.com,logging.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud Logging API,Disable unused APIs.,PASS
+v1,api,enabled_api,monitoring.googleapis.com,monitoring.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud Monitoring API,Disable unused APIs.,PASS
+v1,api,enabled_api,networkconnectivity.googleapis.com,networkconnectivity.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Network Connectivity API,Disable unused APIs.,PASS
+v1,api,enabled_api,osconfig.googleapis.com,osconfig.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=OS Config API,Disable unused APIs.,PASS
+v1,api,enabled_api,oslogin.googleapis.com,oslogin.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud OS Login API,Disable unused APIs.,PASS
+v1,api,enabled_api,pubsub.googleapis.com,pubsub.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud Pub/Sub API,Disable unused APIs.,PASS
+v1,api,enabled_api,run.googleapis.com,run.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud Run Admin API,Disable unused APIs.,PASS
+v1,api,enabled_api,secretmanager.googleapis.com,secretmanager.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Secret Manager API,Disable unused APIs.,PASS
+v1,api,enabled_api,servicemanagement.googleapis.com,servicemanagement.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Service Management API,Disable unused APIs.,PASS
+v1,api,enabled_api,servicenetworking.googleapis.com,servicenetworking.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Service Networking API,Disable unused APIs.,PASS
+v1,api,enabled_api,serviceusage.googleapis.com,serviceusage.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Service Usage API,Disable unused APIs.,PASS
+v1,api,enabled_api,spanner.googleapis.com,spanner.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud Spanner API,Disable unused APIs.,PASS
+v1,api,enabled_api,sql-component.googleapis.com,sql-component.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud SQL,Disable unused APIs.,PASS
+v1,api,enabled_api,sqladmin.googleapis.com,sqladmin.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud SQL Admin API,Disable unused APIs.,PASS
+v1,api,enabled_api,storage-api.googleapis.com,storage-api.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Google Cloud Storage JSON API,Disable unused APIs.,PASS
+v1,api,enabled_api,storage-component.googleapis.com,storage-component.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud Storage,Disable unused APIs.,PASS
+v1,api,enabled_api,storage.googleapis.com,storage.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Cloud Storage API,Disable unused APIs.,PASS
+v1,api,enabled_api,telemetry.googleapis.com,telemetry.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Telemetry API,Disable unused APIs.,PASS
+v1,api,enabled_api,vpcaccess.googleapis.com,vpcaccess.googleapis.com,global,ENABLED,n/a,,,INFO,API enabled,title=Serverless VPC Access API,Disable unused APIs.,PASS
+v1,api,artifact_repository,aumai-backend-prod,projects/aumai-496908/locations/asia-south1/repositories/aumai-backend-prod,asia-south1,ACTIVE,no,,,INFO,Artifact repository inventoried,format=DOCKER mode=STANDARD_REPOSITORY,Keep repositories private.,PASS
+v1,api,artifact_repository,aumai-frontend-prod,projects/aumai-496908/locations/asia-south1/repositories/aumai-frontend-prod,asia-south1,ACTIVE,no,,,INFO,Artifact repository inventoried,format=DOCKER mode=STANDARD_REPOSITORY,Keep repositories private.,PASS
+v1,api,artifact_repository,aumai-oracle-development,projects/aumai-496908/locations/asia-south1/repositories/aumai-oracle-development,asia-south1,ACTIVE,no,,,INFO,Artifact repository inventoried,format=DOCKER mode=STANDARD_REPOSITORY,Keep repositories private.,PASS
+v1,api,artifact_repository,aumai-oracle-prod,projects/aumai-496908/locations/asia-south1/repositories/aumai-oracle-prod,asia-south1,ACTIVE,no,,,INFO,Artifact repository inventoried,format=DOCKER mode=STANDARD_REPOSITORY,Keep repositories private.,PASS

@@ -1,0 +1,2 @@
+version,service,resource_type,resource_name,resource_id,region,resource_status,public_access,principal,assigned_role,risk_level,finding,evidence,recommendation,audit_status
+v1,loadbalancer,cloud_armor,cloud-armor-policies,projects/theta-webbing-484912-u9/cloud-armor,global,ABSENT,n/a,,,INFO,No Cloud Armor policy found,count=0 public_forwarding_rules=0,Attach Cloud Armor to public backends.,PASS

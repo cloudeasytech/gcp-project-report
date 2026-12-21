@@ -1,0 +1,92 @@
+version,service,resource_type,resource_name,resource_id,region,resource_status,public_access,principal,assigned_role,risk_level,finding,evidence,recommendation,audit_status
+v1,network,vpc_network,default,6464720747651232941,global,ACTIVE,no,,,MEDIUM,Auto-mode VPC network,autoCreateSubnetworks=True,Prefer custom VPCs and avoid unused default networks.,REVIEW
+v1,network,subnet,default,7563076994864870567,us-central1,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.128.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,4851469707730580646,europe-west1,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.132.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,183561051275097254,us-west1,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.138.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,7293480235542607014,asia-east1,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.140.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,1412992957264000166,us-east1,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.142.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,460709617234179238,asia-northeast1,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.146.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,8922091555982505126,asia-southeast1,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.148.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,4875515661957821606,us-east4,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.150.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,1503260126010242214,australia-southeast1,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.152.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,2568927888235132070,europe-west2,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.154.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,8056518670741501094,europe-west3,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.156.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,3708976886229595302,southamerica-east1,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.158.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,8416166987156780198,asia-south1,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.160.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,7164887823778673830,northamerica-northeast1,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.162.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,4114686257288279206,europe-west4,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.164.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,2571540602740634790,europe-north1,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.166.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,3001478399712130214,us-west2,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.168.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,62731775718814886,asia-east2,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.170.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,5317146593292022950,europe-west6,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.172.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,1176020344320390310,asia-northeast2,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.174.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,7681725487891707046,asia-northeast3,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.178.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,1743958038967579814,us-west3,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.180.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,1514167152508761254,us-west4,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.182.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,5233776154180678822,asia-southeast2,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.184.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,5892852397718992038,europe-central2,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.186.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,979337324931937446,northamerica-northeast2,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.188.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,2750470868732310694,asia-south2,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.190.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,8313223737832469670,australia-southeast2,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.192.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,3566691298387260582,southamerica-west1,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.194.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,2360327008910144678,europe-west8,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.198.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,5074055644816438438,europe-west9,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.200.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,7376870392848807078,us-east5,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.202.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,7613642697107666086,europe-southwest1,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.204.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,4136713405087708326,us-south1,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.206.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,493988793370113190,me-west1,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.208.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,5200268322575840422,europe-west12,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.210.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,4395712538765522086,me-central1,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.212.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,1962570255131309222,europe-west10,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.214.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,1818730709454666707,me-central2,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.216.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,7413546467209082022,africa-south1,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.218.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,6029629019989308582,northamerica-south1,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.224.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,8951131311634478246,europe-north2,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.226.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,subnet,default,729665679105029286,asia-southeast3,ACTIVE,no,,,MEDIUM,Subnet flow logs are off,cidr=10.232.0.0/20 privateGoogleAccess=False flowLogs=None,Enable flow logs on production subnets.,REVIEW
+v1,network,route,default-route-214e09617abfad1b,4621307151981835433,global,ACTIVE,yes,,,INFO,Route inventoried,dest=0.0.0.0/0 nextHop=https://www.googleapis.com/compute/v1/projects/stepmint-485118/global/gateways/default-internet-gateway,Review default internet routes.,PASS
+v1,network,route,default-route-r-0776c7ffdb9f29d3,1080741829208011937,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.192.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-0bb674e3969af00a,5990456272549934243,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.200.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-1df309fcfdbd3902,5149638230183343265,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.160.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-20ec34d29c0cd8f6,1080954881060730020,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.214.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-22c0cdefe6d2d881,4309831828708619428,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.188.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-274d3606dd4becbb,168006891637142692,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.182.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-2787d5d0a71a3941,8784434980812584096,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.218.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-2c78d628baeb3252,1015322429248599202,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.186.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-2cd287d8d613e04c,8874852670982681763,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.172.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-303ecedd72dcd94c,1867809953592997029,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.162.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-361fe314863a313b,125761876781528229,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.142.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-3c413ce031f6d2a0,1031431472891393188,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.198.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-3c9f12b366ecc851,8664752744992175267,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.166.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-40f0c8d954ec4bc5,491451558619870371,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.154.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-4155e55184f9de4a,7275982590318310564,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.168.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-47754fe475958aa2,2514643255415108772,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.226.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-4de22be8361073d2,5151186557303616677,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.150.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-57506de1b911fe38,3901211380356314275,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.156.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-5882c95a29e6d5b1,7356467258083341476,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.132.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-5d7c4c1ba4a3d046,405388106294457506,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.148.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-5ff5a96c6d82d872,4832974779690087589,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.206.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-6313c53988a94bc7,157467780627133603,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.204.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-8594653c2e859e3d,6305506992888312993,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.146.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-88b5b90f6049f133,6688825891979097252,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.202.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-8bc85c14683b5be4,130190507754747041,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.194.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-953c8711857f1573,4257010207778501796,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.138.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-9a8ccf694bfccca7,2907907091150238883,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.164.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-9cd9efa0703a17d8,502434971111748770,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.174.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-a130773802c0b681,7915242151105623201,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.212.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-a5daa5fa8e5dc6ac,7353460772386206882,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.232.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-ad3141c10e26d191,3603156906465129637,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.180.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-bfcc1b8601b9b672,281098921048634528,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.190.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-ca78468b88e3be04,5754556572501636258,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.158.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-d383dac65c446ea9,1067188952519392173,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.216.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-df8c5b424fd70503,8914766051172512930,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.170.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-e60ee7da37453cf3,8671568299745178786,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.178.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-e9ecd47f51746b81,2300026737521161378,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.208.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-ec8a111f4547b640,2028518460054140070,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.128.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-ef677b3fc6cf1bd4,6214405299111556287,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.152.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-f01156aa1f06056c,7911573669214254243,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.140.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-f14a950888d3e2a4,7268445893376439457,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.184.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-f2a12c59b5b74452,4326321509533054115,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.210.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-fd2345a39cbe29ab,3641113001338696869,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.224.0.0/20 nextHop=None,Review default internet routes.,PASS
+v1,network,route,default-route-r-fee497e62d44dcc2,5977178548657959152,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.8.0.0/28 nextHop=None,Review default internet routes.,PASS
+v1,network,route,peering-route-0d454b3a2fe4734a,8544359236817510358,global,ACTIVE,no,,,INFO,Route inventoried,dest=10.84.160.0/24 nextHop=None,Review default internet routes.,PASS
+v1,network,vpc_connector,cloudrun-connection,projects/stepmint-485118/locations/asia-south1/connectors/cloudrun-connection,asia-south1,READY,no,,,INFO,VPC connector inventoried,network=default ipCidrRange=10.8.0.0/28,Keep connectors on private ranges.,PASS

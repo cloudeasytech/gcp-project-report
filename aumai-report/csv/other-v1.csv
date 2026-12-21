@@ -1,0 +1,17 @@
+version,service,resource_type,resource_name,resource_id,region,resource_status,public_access,principal,assigned_role,risk_level,finding,evidence,recommendation,audit_status
+v1,other,project,aumai,aumai-496908,global,ACTIVE,n/a,,,INFO,Project identity verified,"projectId=aumai-496908 number=212513014276 parent={'id': '1094872594242', 'type': 'organization'} createTime=2026-05-20T08:42:19.419Z auditor=divyanshu.espsofttech@gmail.com checked=2026-12-21T10:15:05.361893+00:00",Continue least-privilege IAM and set organization policy constraints.,PASS
+v1,other,organization_iam,organization-iam,organizations/1094872594242,global,NOT_CHECKED,n/a,,,INFO,Organization IAM was not checked,ERROR: (gcloud.organizations.get-iam-policy) [divyanshu.espsofttech@gmail.com] does not have permission to access organizations instance [1094872594242:getIamPolicy] (or it may not exist): The caller does not have permission. This command i,Review organization IAM with an org admin.,NOT_CHECKED
+v1,other,org_policy,org-policies,projects/aumai-496908,global,NONE_VISIBLE,n/a,,,MEDIUM,Org Policy list succeeded and returned no project policies,gcloud resource-manager org-policies list returned [],"Set baseline constraints such as restrict public IPs, disable SA key creation, and require OS Login.",REVIEW
+v1,other,scc,security-command-center,projects/aumai-496908,global,NOT_CHECKED,n/a,,,INFO,security-command-center was not checked,"API [securitycenter.googleapis.com] not enabled on project [aumai-496908]. Would
+ you like to enable and retry (this will take a few minutes)? (y/N)?  
+ERROR: (gcloud.scc.findings.list) PERMISSION_DEN; API was not enabled",Do not enable APIs during this read-only review. Check later with an authorized admin.,NOT_CHECKED
+v1,other,cloud_asset,cloud-asset-inventory,projects/aumai-496908,global,NOT_CHECKED,n/a,,,INFO,cloud-asset-inventory was not checked,"API [cloudasset.googleapis.com] not enabled on project [aumai-496908]. Would you
+ like to enable and retry (this will take a few minutes)? (y/N)?  
+ERROR: (gcloud.asset.search-all-resources) [divyansh; API was not enabled",Do not enable APIs during this read-only review. Check later with an authorized admin.,NOT_CHECKED
+v1,other,essential_contacts,essential-contacts,projects/aumai-496908,global,NOT_CHECKED,n/a,,,INFO,essential-contacts was not checked,"API [essentialcontacts.googleapis.com] not enabled on project [aumai-496908]. 
+Would you like to enable and retry (this will take a few minutes)? (y/N)?  
+ERROR: (gcloud.essential-contacts.list) [divy; API was not enabled",Do not enable APIs during this read-only review. Check later with an authorized admin.,NOT_CHECKED
+v1,other,audit_recheck,confirmed-backdoor-review,projects/aumai-496908/backdoor-review,global,CHECKED,n/a,,,INFO,No confirmed backdoor found in this read-only check,"Public IAM, public service paths, and unexpected Owner access are recorded separately. Secret and key material was not opened.",Close the red access paths. Re-check after those controls change.,PASS
+v1,other,binary_authorization,binauthz-policy,projects/aumai-496908/policy,global,NOT_CHECKED,n/a,,,INFO,Binary Authorization was not checked,"API [binaryauthorization.googleapis.com] not enabled on project [aumai-496908]. 
+Would you like to enable and retry (this will take a few minutes)? (y/N)?  
+ERROR: (gcloud.container.binauthz.policy.export) [divyanshu.espsofttech@gmail.com] ",Recheck Binary Authorization with read access.,NOT_CHECKED

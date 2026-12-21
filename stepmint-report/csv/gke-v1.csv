@@ -1,0 +1,2 @@
+version,service,resource_type,resource_name,resource_id,region,resource_status,public_access,principal,assigned_role,risk_level,finding,evidence,recommendation,audit_status
+v1,gke,gke_cluster,gke-clusters,projects/stepmint-485118,global,NOT_CHECKED,n/a,,,INFO,GKE was not checked,"ERROR: (gcloud.container.clusters.list) ResponseError: code=403, message=Kubernetes Engine API has not been used in project stepmint-485118 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/conta",Recheck GKE with read access.,NOT_CHECKED

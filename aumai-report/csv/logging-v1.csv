@@ -1,0 +1,6 @@
+version,service,resource_type,resource_name,resource_id,region,resource_status,public_access,principal,assigned_role,risk_level,finding,evidence,recommendation,audit_status
+v1,logging,log_sink,_Required,_Required,global,ACTIVE,no,,,INFO,Log sink inventoried,destination=logging.googleapis.com/projects/aumai-496908/locations/global/buckets/_Required,Keep audit logs exported.,PASS
+v1,logging,log_sink,_Default,_Default,global,ACTIVE,no,,,INFO,Log sink inventoried,destination=logging.googleapis.com/projects/aumai-496908/locations/global/buckets/_Default,Keep audit logs exported.,PASS
+v1,logging,log_bucket,_Default,projects/aumai-496908/locations/global/buckets/_Default,global,ACTIVE,no,,,INFO,Log bucket inventoried,retentionDays=30,Keep retention long enough for investigations.,PASS
+v1,logging,log_bucket,_Required,projects/aumai-496908/locations/global/buckets/_Required,global,ACTIVE,no,,,INFO,Log bucket inventoried,retentionDays=400,Keep retention long enough for investigations.,PASS
+v1,logging,monitoring_alert_policy,alert-policies,projects/aumai-496908/alertPolicies,global,ABSENT,n/a,,,MEDIUM,No monitoring alert policies found,count=0,"Alert on IAM changes, public firewall changes, and SQL exposure.",REVIEW

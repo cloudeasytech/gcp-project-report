@@ -1,0 +1,2 @@
+version,service,resource_type,resource_name,resource_id,region,resource_status,public_access,principal,assigned_role,risk_level,finding,evidence,recommendation,audit_status
+v1,cloudrun,cloud_run_service,cloud-run,projects/theta-webbing-484912-u9,global,ABSENT,no,,,INFO,No Cloud Run services found,run services list returned [],No Cloud Run action required.,PASS

@@ -1,0 +1,8 @@
+version,service,resource_type,resource_name,resource_id,region,resource_status,public_access,principal,assigned_role,risk_level,finding,evidence,recommendation,audit_status
+v1,other,Project,Anexa,anexa-487006,global,ACTIVE,n/a,,,INFO,Project identity verified,,Continue least-privilege IAM and enable organization policy constraints.,PASS
+v1,other,Organization,org-1094872594242,org-1094872594242,global,UNKNOWN,unknown,,,MEDIUM,Resource or control could not be inspected,,This was not checked. Get read access and audit it before treating it as safe.,NOT_CHECKED
+v1,other,Organization,organization-policies,organization-policies,global,UNKNOWN,unknown,,,MEDIUM,Resource or control could not be inspected,,This was not checked. Get read access and audit it before treating it as safe.,NOT_CHECKED
+v1,other,Security,security-command-center,security-command-center,global,UNKNOWN,unknown,,,MEDIUM,Resource or control could not be inspected,,This was not checked. Get read access and audit it before treating it as safe.,NOT_CHECKED
+v1,other,Inventory,cloud-asset-inventory,cloud-asset-inventory,global,UNKNOWN,unknown,,,MEDIUM,Resource or control could not be inspected,,This was not checked. Get read access and audit it before treating it as safe.,NOT_CHECKED
+v1,other,Security,essential-contacts,essential-contacts,global,UNKNOWN,unknown,,,MEDIUM,Resource or control could not be inspected,,This was not checked. Get read access and audit it before treating it as safe.,NOT_CHECKED
+v1,other,Security,project-policy,projects/anexa-487006/policy,global,ACTIVE,n/a,,,MEDIUM,Binary Authorization evaluationMode ALWAYS_ALLOW,,Require signed/attested images for production deploys.,FAIL
